@@ -1,0 +1,41 @@
+*{box-sizing:border-box}
+:root{--bg:#20143a;--cream:#fff7ee;--muted:#c9bddb}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:"Vazirmatn",sans-serif;overflow-x:hidden;position:relative;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:35px 35px;z-index:-1}
+.color-orb{position:fixed;border-radius:50%;filter:blur(75px);opacity:.28;pointer-events:none;z-index:-1}
+.orb-one{width:390px;height:390px;background:#ff397e;top:-150px;right:-130px}
+.orb-two{width:440px;height:440px;background:#654bff;left:-180px;top:38%}
+.orb-three{width:340px;height:340px;background:#00cfa8;right:35%;bottom:-200px}
+.topbar{height:76px;max-width:1120px;margin:auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:9px;color:#fff;text-decoration:none;font:800 13px Arial,sans-serif;letter-spacing:3px}
+.brand-mark{color:#ffcb54;font-size:23px}.top-note{font-size:11px;color:#c4b5d7}
+.hero{text-align:center;padding:58px 20px 70px;position:relative}
+.eyebrow,.section-kicker{font-size:11px;letter-spacing:2px;color:#ffd17d;font-weight:700}
+.eyebrow{display:flex;align-items:center;justify-content:center;gap:12px}.eyebrow span{height:1px;width:32px;background:linear-gradient(90deg,transparent,#ffca72)}
+h1{font-size:clamp(78px,15vw,150px);line-height:1;margin:24px 0 7px;font-weight:900;letter-spacing:-7px;background:linear-gradient(110deg,#ff547c 5%,#ffb34e 28%,#fff080 45%,#69e4ae 62%,#68caff 78%,#b28bff 94%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 10px 35px #ff4b7833)}
+.name-heart{font-size:.25em;vertical-align:top;display:inline-block;margin:15px 0 0 10px;color:#ff7c9a;-webkit-text-fill-color:#ff7c9a}
+.hero-subtitle{color:#e0d4eb;font-size:clamp(14px,2vw,19px);font-weight:400;margin:12px 0 25px}
+.rainbow-art{width:min(390px,85vw);height:205px;margin:0 auto 20px;position:relative;overflow:hidden}
+.rainbow{position:absolute;left:50%;transform:translateX(-50%);border-radius:230px 230px 0 0;border-style:solid;border-bottom:0}
+.rainbow-outer{width:340px;height:170px;bottom:0;border-width:13px;border-color:#ff5577 #ff9e4b #ffe36c #70dda5;border-right-color:#ff9e4b;border-left-color:#70dda5;filter:drop-shadow(0 0 12px #ff70a855)}
+.rainbow-inner{width:286px;height:143px;bottom:0;border-width:12px;border-color:#6bcaff #a88aff #f58bd4 #ff5577;border-right-color:#a88aff;border-left-color:#ff5577}
+.moon{position:absolute;top:5px;right:42px;font-size:47px;color:#ffe7a2;transform:rotate(-20deg);text-shadow:0 0 25px #ffe4a077}
+.little-star{position:absolute;color:#ffdb91;text-shadow:0 0 15px #ffd36d}.star-one{top:50px;left:45px;font-size:23px}.star-two{top:15px;left:115px;font-size:17px}.star-three{top:87px;right:55px;font-size:19px}
+.watermelon{position:absolute;bottom:6px;left:70px;font-size:40px;transform:rotate(-12deg)}.cherries{position:absolute;bottom:12px;right:75px;font-size:31px}
+.intro{font-size:15px;line-height:2.1;color:#e0d5eb;margin:12px 0 17px}
+.wish-button{border:0;border-radius:50px;padding:14px 28px;background:linear-gradient(100deg,#ff5b83,#ff9e55,#e6c45f);color:#28132c;font-family:inherit;font-weight:800;font-size:13px;cursor:pointer;box-shadow:0 9px 30px #ff6d8040;transition:.25s}
+.wish-button:hover{transform:translateY(-3px);box-shadow:0 14px 35px #ff6d8060}.wish-button span{font-size:17px;margin-right:8px}
+.message-section,.colors-section{max-width:850px;margin:0 auto;padding:55px 24px;text-align:center}
+h2{font-size:clamp(21px,4vw,31px);margin:13px 0 30px;color:#fff4e8}
+.message-card{position:relative;text-align:right;padding:38px clamp(22px,6vw,55px);border:1px solid #ffffff24;border-radius:22px;background:linear-gradient(135deg,#ffffff13,#ffffff07);box-shadow:0 20px 70px #08051330}
+.message-card p{font-size:14px;line-height:2.5;color:#f0e7f4;margin:0}.quote-mark{position:absolute;top:5px;left:24px;font:90px Georgia;color:#ff9b8060}.signature{display:block;text-align:left;color:#ffcb83;font-size:12px;line-height:2;margin-top:24px}
+.colors-section{padding-top:75px;padding-bottom:90px}.color-wishes{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:35px}
+.color-wish{padding:18px 10px;border-radius:16px;background:#ffffff0d;border:1px solid #ffffff19;display:flex;align-items:center;flex-direction:column;gap:7px;transition:.25s}
+.color-wish:hover{transform:translateY(-5px);background:#ffffff18}.color-wish span{font-size:13px;font-weight:700}.color-wish small{font-size:10px;color:#c9bddb}
+.dot{width:23px;height:23px;border-radius:50%;display:block;box-shadow:0 0 20px currentColor}.red{background:#ff526d;color:#ff526d}.orange{background:#ff9a4b;color:#ff9a4b}.yellow{background:#ffe16a;color:#ffe16a}.green{background:#64d99b;color:#64d99b}.blue{background:#62c5ff;color:#62c5ff}.purple{background:#9c80ff;color:#9c80ff}.pink{background:#f58bd4;color:#f58bd4}
+footer{text-align:center;padding:35px 20px 48px;border-top:1px solid #ffffff18;color:#c9bddb}footer p{font:700 12px Arial,sans-serif;letter-spacing:2px;color:#f4d8c1;margin:10px 0}footer span{font-size:11px}.footer-star{font-size:25px;color:#ffcb72}
+.wish-modal{position:fixed;inset:0;background:#0b0714c9;display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:.25s;z-index:10;backdrop-filter:blur(8px)}.wish-modal.show{opacity:1;visibility:visible}
+.modal-card{width:min(390px,100%);background:linear-gradient(145deg,#39234e,#1b1a3b);border:1px solid #ffffff2b;border-radius:24px;padding:38px 25px;text-align:center;position:relative;box-shadow:0 25px 90px #0008;transform:translateY(12px);transition:.25s}.show .modal-card{transform:translateY(0)}
+.close-modal{position:absolute;top:12px;left:16px;border:0;background:none;color:#fff;font-size:27px;cursor:pointer}.modal-icon{font-size:35px}.modal-card h2{margin:14px 0;font-size:23px}.modal-card p{font-size:14px;line-height:2.2;color:#e2d5ee}.mini-rainbow{font-size:25px;margin-top:20px}
+@media(max-width:600px){.topbar{height:65px;padding:0 18px}.top-note{font-size:9px}.hero{padding-top:48px}.rainbow-art{height:185px}.rainbow-outer{width:300px;height:150px}.rainbow-inner{width:250px;height:125px}.color-wishes{grid-template-columns:repeat(2,1fr)}.message-section,.colors-section{padding-left:18px;padding-right:18px}}
